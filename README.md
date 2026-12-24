@@ -19,6 +19,8 @@ Hai thư mục đi kèm **bắt buộc phải giữ nguyên vị trí**, vì cá
 
 ## Cài đặt (làm một lần)
 
+> Cách nhanh nhất: gửi file **`HUONG DAN CAI DAT AI Agent SEO.docx`** (ở thư mục gốc repo) cho trợ lý AI và nói "hãy hướng dẫn tôi cài agent số ...". File có hướng dẫn đầy đủ cho cả 5 agent.
+
 **Cần có:** Windows 10/11, [Python 3.12+](https://www.python.org/downloads/), [Git](https://git-scm.com/download/win), Claude Code hoặc Codex.
 
 1. **Tải về đúng đường dẫn.** Các file hướng dẫn của agent ghi đường dẫn tuyệt đối `D:\Codex\Project\AI SEO Agent\...`, nên cách đơn giản nhất là đặt repo đúng chỗ đó:
