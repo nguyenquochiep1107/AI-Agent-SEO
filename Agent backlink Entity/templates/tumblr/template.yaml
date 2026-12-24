@@ -1,0 +1,8 @@
+{
+  "platform": "tumblr",
+  "skill_id": "S10",
+  "fields": ["blocks", "tags", "alt_text", "optional_link"],
+  "requires_media": false,
+  "link_mode": ["NO_LINK", "OPTIONAL"],
+  "notes": "NPF-oriented microblog; exact API/readback remains a later evidence gate."
+}

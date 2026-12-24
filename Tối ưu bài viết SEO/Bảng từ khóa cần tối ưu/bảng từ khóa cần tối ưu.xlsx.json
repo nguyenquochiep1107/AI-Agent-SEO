@@ -1,0 +1,17 @@
+{
+  "status": "TRACKING_WORKBOOK_READY",
+  "input_workbook": "Bảng từ khóa cần tối ưu\\bảng từ khóa cần tối ưu.xlsx",
+  "output_workbook": "Bảng từ khóa cần tối ưu\\bảng từ khóa cần tối ưu.xlsx",
+  "source_sha256": "15c5dd072bf8e50de75aa20d2c18ced676ec79ff390a7d8a7ccbaa280bba551a",
+  "input_sheet": "Sheet1_Input",
+  "tracking_sheet": "Sheet2_Theo_doi",
+  "target_count": 24,
+  "tracking_row_count": 24,
+  "preserved_tracking_url_count": 24,
+  "template_data_imported": false,
+  "tracking_reset": false,
+  "rank_math_reference_status": "NOT_READ",
+  "gsc_url_mapping_status": "GSC_URL_MAPPING_UNVERIFIED",
+  "no_cms_write": true,
+  "next_action": "Xác minh từng cặp query–URL trong Sheet1 bằng dữ liệu GSC query + page trước khi tạo candidate."
+}

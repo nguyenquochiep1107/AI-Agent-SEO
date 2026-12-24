@@ -1,0 +1,16 @@
+{
+  "campaign_id": "fixture_campaign",
+  "choices": [
+    {
+      "platform": "pinterest",
+      "account_id": "acct_pinterest_fuwa3e",
+      "placement_id": "place_pinterest_fuwa3e_primary",
+      "angle_id": "angle_fixture",
+      "target_id": "target_fixture"
+    }
+  ],
+  "start_date": "2026-12-10",
+  "end_date": "2026-12-10",
+  "timezone_name": "Asia/Bangkok",
+  "max_items": 1
+}

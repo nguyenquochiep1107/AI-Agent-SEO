@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "D:/Codex/Project/AI SEO Agent/Skills"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.wpcom_oauth_token.json)"
+    ]
+  }
+}

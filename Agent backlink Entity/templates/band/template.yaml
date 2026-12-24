@@ -1,0 +1,9 @@
+{
+  "platform": "band",
+  "skill_id": "S11",
+  "fields": ["text", "community_disclosure", "optional_link", "media"],
+  "requires_media": false,
+  "link_mode": ["NO_LINK", "OPTIONAL"],
+  "conditional": true,
+  "notes": "Offline/conditional until group rules, membership, permission and visibility are approved."
+}

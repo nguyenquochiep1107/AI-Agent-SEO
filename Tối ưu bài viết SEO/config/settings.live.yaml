@@ -1,0 +1,36 @@
+# Canonical local live auto-publish config for the explicitly authorized daily flow.
+# Use web research captured by the web-enabled Codex automation; paid SERP stays disabled.
+mode: AUTO_PUBLISH
+dry_run: false
+provenance_mode: LIVE
+locale: vi-VN
+country: VN
+device: mobile
+serp:
+  provider: codex_web
+  preferred_live_provider: codex_web
+  organic_limit: 5
+  include_ai_overview: true
+  max_keywords_per_job: 10
+  max_requests_per_job: 40
+  cache_ttl_hours: 24
+budget:
+  allow_paid_calls: false
+  max_cost_per_job_usd: 0
+  max_cost_per_day_usd: 0
+  max_requests_per_job: 40
+qa:
+  min_score: 90
+  max_repairs: 2
+  require_human_for_sensitive_claims: true
+cms:
+  provider: wordpress
+  allow_live_write: true
+  auto_publish: true
+  allowed_sites: [https://fuwa.com.vn]
+  preserve_url: true
+  require_approval: false
+  require_backup: true
+  allowed_fields: [content,seo_title,meta_description]
+monitoring:
+  enabled: false

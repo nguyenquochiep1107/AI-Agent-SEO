@@ -1,0 +1,10 @@
+{
+  "placements": [
+    {"placement_id": "place_pinterest_fuwa3e_primary", "account_id": "acct_pinterest_fuwa3e", "platform": "pinterest", "placement_type": "BOARD", "owner_supplied_url": "https://www.pinterest.com/fuwa3e_ecoenzyme/", "remote_id": null, "visibility": "UNKNOWN", "approval": "NEEDS_REVIEW"},
+    {"placement_id": "place_linkedin_fuwa3e_profile", "account_id": "acct_linkedin_fuwa3e", "platform": "linkedin", "placement_type": "MEMBER_PROFILE", "owner_supplied_url": "https://www.linkedin.com/in/fuwa-biotech-4ba533402/", "remote_id": null, "visibility": "UNKNOWN", "approval": "NEEDS_REVIEW"},
+    {"placement_id": "place_threads_fuwa3e_profile", "account_id": "acct_threads_fuwa3e", "platform": "threads", "placement_type": "PROFILE", "owner_supplied_url": "https://www.threads.com/@fuwa3e_ecoenzyme", "remote_id": null, "visibility": "UNKNOWN", "approval": "NEEDS_REVIEW"},
+    {"placement_id": "place_x_fuwa3e_profile", "account_id": "acct_x_fuwa3e", "platform": "x", "placement_type": "PROFILE", "owner_supplied_url": "https://x.com/fuwa3e_enzyme", "remote_id": null, "visibility": "UNKNOWN", "approval": "NEEDS_REVIEW"},
+    {"placement_id": "place_tumblr_fuwa3e_blog", "account_id": "acct_tumblr_fuwa3e", "platform": "tumblr", "placement_type": "BLOG", "owner_supplied_url": "https://www.tumblr.com/fuwa3e-ecoenzyme", "remote_id": null, "visibility": "UNKNOWN", "approval": "NEEDS_REVIEW"},
+    {"placement_id": "place_band_fuwa3e_group", "account_id": "acct_band_fuwa3e", "platform": "band", "placement_type": "GROUP", "owner_supplied_url": "https://www.band.us/band/102233463/post", "remote_id": null, "visibility": "UNKNOWN", "approval": "NEEDS_REVIEW"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "seo-agent/audit/v1",
+  "type": "object",
+  "required": ["job_id", "rubric_version", "scores", "total_score", "checks", "hard_gates", "verdict", "publish_ready", "status"],
+  "properties": {
+    "job_id": {"type": "string"},
+    "rubric_version": {"type": "string"},
+    "scores": {"type": "object"},
+    "total_score": {"type": "number", "minimum": 0, "maximum": 100},
+    "checks": {"type": "array"},
+    "hard_gates": {"type": "array", "items": {"type": "string"}},
+    "verdict": {"enum": ["PASS", "REPAIR", "BLOCKED"]},
+    "publish_ready": {"type": "boolean"},
+    "status": {"type": "string"}
+  },
+  "additionalProperties": true
+}
+

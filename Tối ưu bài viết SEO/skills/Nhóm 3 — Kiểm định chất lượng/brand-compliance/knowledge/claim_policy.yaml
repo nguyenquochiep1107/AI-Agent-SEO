@@ -1,0 +1,20 @@
+schema_version: "1.0"
+status: APPROVED
+approved_by: project_owner
+approved_at: 2026-12-07
+approval_scope: "Agent 2 tối ưu bài viết đã tồn tại trên toàn bộ https://fuwa.com.vn/"
+require_evidence_for_new_claims: true
+require_primary_source_for_high_risk: true
+require_two_verified_numeric_evidence: true
+minimum_verified_numeric_evidence: 2
+minimum_distinct_external_numeric_sources: 2
+numeric_evidence_external_only: true
+numeric_evidence_rule: "Mỗi bài phải có ít nhất 2 dẫn chứng định lượng đã xác minh từ nguồn bên ngoài website FUWA; mỗi dẫn chứng có giá trị, đơn vị, URL/report, phạm vi áp dụng và thời điểm truy xuất."
+numeric_evidence_source_rule: "Cho phép nguồn Statista, Nielsen/NielsenIQ, PwC, cơ quan nhà nước, tổ chức quốc tế hoặc nghiên cứu chuyên môn khi URL/report, thời điểm và phạm vi được kiểm chứng; không dùng snippet, đối thủ hoặc AI Overview làm nguồn độc lập."
+first_party_numeric_data_rule: "Số liệu từ trang FUWA/SKU có thể mô tả sản phẩm nhưng không được tính vào quota external numeric evidence."
+numeric_evidence_failure_status: NEEDS_EVIDENCE
+high_risk_categories: [health, safety, certification, performance, disinfection, environmental_impact, ingredients, manufacturing_origin, price, review]
+forbidden_claim_patterns: ["cam kết", "an toàn tuyệt đối", "không hóa chất", "100% an toàn", "chữa bệnh", "tác dụng y tế", "cam kết lên Top", "bảo đảm lên Top", "bảo đảm xuất hiện trong Google AI Overview"]
+approved_claims: []
+claim_scope_rule: "Chỉ khẳng định theo đúng SKU, nhãn, tài liệu chính thức hoặc nguồn chuyên môn đã xác minh; thiếu bằng chứng thì bỏ hoặc viết lại, không suy diễn."
+source_rule: "Mỗi claim trọng tâm phải có URL/file và phạm vi sử dụng; phân biệt dữ kiện, tuyên bố thương hiệu và trải nghiệm."

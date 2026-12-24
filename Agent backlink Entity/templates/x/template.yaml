@@ -1,0 +1,8 @@
+{
+  "platform": "x",
+  "skill_id": "S09",
+  "fields": ["text", "optional_link", "media"],
+  "requires_media": false,
+  "link_mode": ["NO_LINK", "OPTIONAL"],
+  "notes": "Short insight; limits are evidence-driven and not guessed from memory."
+}

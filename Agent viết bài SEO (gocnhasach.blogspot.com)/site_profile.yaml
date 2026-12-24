@@ -1,0 +1,124 @@
+# Canonical site profile for the Góc Nhà Sạch SEO Writer Agent.
+# Do not store OAuth secrets or access tokens in this file.
+
+profile_version: "1.0"
+last_verified: "2026-12-22"
+verification_mode: "public_read"
+
+site:
+  name: "Góc Nhà Sạch"
+  url: "https://gocnhasach.blogspot.com"
+  blog_id: "3901644644331715245"
+  visibility: "public"
+  tagline: "Góc nhà sạch, cả nhà khỏe mỗi ngày."
+  description: "Mẹo làm sạch nhà cửa an toàn cho cả gia đình mỗi ngày"
+
+api:
+  provider: "Blogger API v3"
+  base_url: "https://www.googleapis.com/blogger/v3"
+  auth_mode: "oauth2_bearer"
+  client_file: ".secrets/google_oauth_client.json"
+  token_file: ".secrets/blogger_oauth_token.json"
+  allowed_scopes:
+    - "https://www.googleapis.com/auth/blogger"
+  write_policy: "draft_only"
+  publish_requires_explicit_approval: true
+  notes:
+    - "API không có chức năng tải ảnh, không có trường slug, mô tả tìm kiếm và ảnh đại diện."
+    - "Never print or commit the OAuth token."
+
+images:
+  host: "Cloudflare KV + Worker (workers.dev), gói miễn phí, không cần thẻ"
+  status: "configured"
+
+content_inventory:
+  public_posts: 0
+  menu_pages: 6
+  about_page:
+    title: "Giới thiệu"
+    url: "https://gocnhasach.blogspot.com/p/gioi-thieu.html"
+  current_content_state: "new_site_with_static_pages"
+
+positioning:
+  core_promise: "Giúp gia đình làm sạch nhà cửa đúng cách, đơn giản và an toàn."
+  editorial_angle: "Nhà sạch cần đúng cách và thói quen đều đặn hơn là nhiều hóa chất mạnh."
+  primary_topics:
+    - "Bếp & Chén bát"
+    - "Giặt giũ"
+    - "Nhà tắm & Sàn nhà"
+    - "Mẹ & Bé"
+    - "Thực phẩm sạch"
+    - "Xe hơi"
+  target_reader:
+    status: "persona_detail_pending"
+    description: "Người chăm sóc nhà cửa trong gia đình, cần mẹo dễ làm và an toàn."
+  language: "vi-VN"
+  tone:
+    - "thân thiện"
+    - "bình tĩnh"
+    - "thực tế"
+    - "không phán xét"
+    - "minh bạch"
+  avoid:
+    - "tuyên bố tuyệt đối về an toàn, diệt khuẩn hoặc hiệu quả"
+    - "hướng dẫn trộn các chất tẩy rửa với nhau"
+    - "quảng cáo trá hình"
+    - "khẳng định vượt quá dữ liệu nguồn"
+
+editorial_principles:
+  - "Ưu tiên nguồn đáng tin cậy."
+  - "Phân biệt dữ liệu với ý kiến."
+  - "Không đồng nhất tự nhiên với an toàn tuyệt đối."
+  - "Minh bạch về tài trợ hoặc liên kết thương mại nếu có."
+  - "Nội dung sức khỏe chỉ mang tính tham khảo, không thay thế tư vấn y tế."
+  - "Đưa khuyến nghị có điều kiện, bối cảnh và giới hạn rõ ràng."
+
+taxonomy:
+  type: "blogger_labels"
+  labels:
+    - name: "Bếp & Chén bát"
+      menu_page: "/p/bep-chen-bat.html"
+      enabled_for_new_posts: true
+    - name: "Giặt giũ"
+      menu_page: "/p/giat-giu.html"
+      enabled_for_new_posts: true
+    - name: "Nhà tắm & Sàn nhà"
+      menu_page: "/p/nha-tam-san-nha.html"
+      enabled_for_new_posts: true
+    - name: "Mẹ & Bé"
+      menu_page: "/p/me-be.html"
+      enabled_for_new_posts: true
+    - name: "Thực phẩm sạch"
+      menu_page: "/p/thuc-pham-sach.html"
+      enabled_for_new_posts: true
+    - name: "Xe hơi"
+      menu_page: "/p/xe-hoi.html"
+      enabled_for_new_posts: true
+
+seo_defaults:
+  primary_search_market: "Việt Nam"
+  language: "Tiếng Việt"
+  title_policy: "Nêu rõ vấn đề và lợi ích; không giật tít."
+  meta_description_policy: "Tóm tắt giá trị bài viết và đúng search intent; không hứa quá mức."
+  slug_policy: "Dán tay vào Liên kết cố định. Chữ thường, không dấu, ngắn, dùng dấu gạch ngang."
+  internal_link_policy: "Chỉ liên kết tới bài/trang liên quan thật sự; site hiện chưa có post để liên kết."
+  external_source_policy: "Ưu tiên cơ quan chuyên môn, tổ chức quốc tế, trường đại học, tài liệu chính thức và nguồn có thể truy vết."
+  schema_or_seo_plugin: "none; Blogger dùng Mô tả tìm kiếm trong trình soạn thảo"
+
+publishing_policy:
+  default_status: "draft"
+  automatic_publish: false
+  automatic_schedule: false
+  human_approval_required: true
+  test_draft: "not_run"
+  image_upload: "allowed_in_draft_flow"
+  draft_tool: "scripts/blogger_publish_draft.py --code <Mã bài>"
+  excel_update_tool: "scripts/update_content_plan.py --code <Mã bài>"
+  rules_source: "Skills/goc-nha-sach-seo-writer/SKILL.md"
+  external_links: "must_be_reviewed"
+  affiliate_or_sponsored_content: "must_be_disclosed_and_approved"
+
+open_questions:
+  - "Tên tác giả hoặc byline mặc định là gì?"
+  - "Website có mục tiêu thương mại, affiliate hoặc tài trợ không?"
+  - "Có quy định riêng về lịch đăng và CTA không?"

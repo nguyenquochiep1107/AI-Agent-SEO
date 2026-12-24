@@ -1,0 +1,15 @@
+{
+  "client_id": "PASTE_WORDPRESS_COM_CLIENT_ID_HERE",
+  "redirect_uri": "http://localhost:8765/oauth/wordpress/callback",
+  "site_id": 259284117,
+  "site_url": "https://nepsongxanh.wordpress.com",
+  "scopes": [
+    "sites",
+    "posts"
+  ],
+  "authorize_endpoint": "https://public-api.wordpress.com/oauth2/authorize",
+  "token_endpoint": "https://public-api.wordpress.com/oauth2/token",
+  "read_verification_endpoint": "https://public-api.wordpress.com/rest/v1.1/sites/259284117",
+  "draft_read_verification_endpoint": "https://public-api.wordpress.com/rest/v1.1/sites/259284117/posts/",
+  "token_storage": ".secrets\\wordpress_token.dpapi"
+}

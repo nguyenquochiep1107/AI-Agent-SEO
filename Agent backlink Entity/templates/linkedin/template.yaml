@@ -1,0 +1,8 @@
+{
+  "platform": "linkedin",
+  "skill_id": "S07",
+  "fields": ["text", "optional_link", "disclosure", "evidence_refs"],
+  "requires_media": false,
+  "link_mode": ["NO_LINK", "OPTIONAL"],
+  "notes": "Professional/B2B utility; identity and claim evidence remain separate gates."
+}

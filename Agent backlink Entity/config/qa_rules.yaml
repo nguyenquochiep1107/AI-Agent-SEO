@@ -1,0 +1,11 @@
+{
+  "defaults": {
+    "max_target_links": 1,
+    "allow_zero_target_links": true,
+    "require_evidence_for_claims": true,
+    "require_authorized_media": true,
+    "block_automated_replies": true,
+    "block_fake_identity": true,
+    "unknown_is_review": true
+  }
+}

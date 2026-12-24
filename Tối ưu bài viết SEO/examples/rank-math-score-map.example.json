@@ -1,0 +1,11 @@
+{
+  "https://fuwa.com.vn/bai-viet/": {
+    "source": "RANK_MATH_EDITOR_CAPTURE",
+    "captured_at": "2026-12-04T10:00:00+07:00",
+    "content_sha256": "sha256-cua-content-tai-thoi-diem-cham-diem",
+    "scores": [
+      {"keyword": "keyword một", "score": 78},
+      {"keyword": "keyword hai", "score": 86}
+    ]
+  }
+}

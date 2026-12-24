@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(py *)",
+      "Bash(\"D:/Codex/Project/AI SEO Agent/Agent viết bài SEO/.venv/Scripts/python.exe\" *)",
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep"
+    ],
+    "deny": [
+      "Read(./.secrets/**)",
+      "Edit(./.secrets/**)",
+      "Bash(python wordpress_oauth.py configure*)",
+      "Bash(python wordpress_oauth.py authorize*)",
+      "Read(./.env)",
+      "Read(../Agent viết bài SEO (nepsongxanh.wordpress.com)/.env)"
+    ],
+    "additionalDirectories": [
+      "D:/Codex/Project/AI SEO Agent/Agent viết bài SEO",
+      "D:/Codex/Project/AI SEO Agent/outputs"
+    ]
+  }
+}

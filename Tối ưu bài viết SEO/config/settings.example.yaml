@@ -1,0 +1,34 @@
+# Runtime configuration example. Default mode is fixture + dry-run.
+mode: HUMAN_APPROVAL
+dry_run: true
+provenance_mode: FIXTURE
+locale: vi-VN
+country: VN
+device: mobile
+serp:
+  provider: fixture
+  preferred_live_provider: dataforseo
+  organic_limit: 5
+  include_ai_overview: true
+  max_keywords_per_job: 10
+  max_requests_per_job: 40
+  cache_ttl_hours: 24
+budget:
+  allow_paid_calls: false
+  max_cost_per_job_usd: 0
+  max_cost_per_day_usd: 0
+qa:
+  min_score: 90
+  max_repairs: 2
+  require_human_for_sensitive_claims: true
+cms:
+  provider: mock
+  allow_live_write: false
+  allowed_sites: []
+  preserve_url: true
+  require_approval: true
+  require_backup: true
+  allowed_fields: [content]
+monitoring:
+  enabled: false
+

@@ -1,0 +1,23 @@
+{
+  "format": "social-backlink-workbook-v1",
+  "source_of_truth": "sqlite",
+  "sheets": {
+    "ENTITY": ["entity_id", "brand", "official_url", "language", "claims", "evidence_id", "row_revision"],
+    "CAMPAIGNS": ["campaign_id", "objective", "start_date", "end_date", "timezone", "quota_id", "enabled", "row_revision"],
+    "TARGETS": ["target_id", "input_url", "canonical_url", "final_url", "topic", "link_policy", "status", "checked_at", "row_revision"],
+    "ACCOUNTS": ["account_id", "platform", "account_ref", "owner", "auth_ref", "enabled", "permission_status", "policy_status", "row_revision"],
+    "PLACEMENTS": ["placement_id", "account_id", "platform", "placement_type", "remote_id", "visibility", "approval", "row_revision"],
+    "QUOTAS": ["quota_id", "scope", "period", "cap", "reserved", "consumed", "budget_minor", "row_revision"],
+    "ANGLES": ["angle_id", "target_id", "audience", "purpose", "format", "evidence_id", "row_revision"],
+    "POST_PLAN": ["instance_id", "campaign_id", "platform", "account_id", "placement_id", "angle_id", "target_id", "link_mode", "due_at", "revision", "state", "row_revision"],
+    "DRAFTS": ["instance_id", "revision", "preview_path", "link", "media_hashes", "qa_status", "content_hash", "row_revision"],
+    "APPROVALS": ["approval_id", "instance_id", "revision", "decision", "reviewer", "approved_at", "expires_at", "payload_hash", "scope", "row_revision"],
+    "PUBLISH_LOG": ["attempt_id", "instance_id", "request_intent", "remote_id", "readback_status", "public_url", "result", "row_revision"],
+    "MONITORING": ["remote_id", "visibility", "status", "link_health", "checked_at", "next_check", "row_revision"],
+    "AUDIT_LOG": ["event_id", "correlation_id", "state_from", "state_to", "reason", "occurred_at"],
+    "DASHBOARD": ["metric", "value", "scope", "generated_at"]
+  },
+  "editable_columns": ["objective", "start_date", "end_date", "timezone", "enabled", "topic", "link_policy", "approval", "audience", "purpose", "format", "reviewer", "expires_at"],
+  "system_columns": ["id", "row_revision", "state", "revision", "payload_hash", "content_hash", "remote_id", "readback_status", "public_url", "occurred_at"],
+  "formula_injection_prefixes": ["=", "+", "-", "@"]
+}

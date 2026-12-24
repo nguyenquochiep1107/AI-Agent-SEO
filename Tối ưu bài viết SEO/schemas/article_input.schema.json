@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "seo-agent/article-input/v1",
+  "type": "object",
+  "required": ["row_number", "url", "primary_keyword", "secondary_keywords", "site_id", "locale", "device"],
+  "properties": {
+    "row_number": {"type": "integer", "minimum": 1},
+    "url": {"type": "string", "format": "uri", "pattern": "^https://"},
+    "primary_keyword": {"type": "string", "minLength": 1},
+    "secondary_keywords": {"type": "array", "items": {"type": "string"}},
+    "site_id": {"type": "string", "minLength": 1},
+    "locale": {"type": "string"},
+    "device": {"type": "string"}
+  },
+  "additionalProperties": true
+}
+

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "seo-agent/optimization-plan/v1",
+  "type": "object",
+  "required": ["job_id", "original_hash", "actions", "protected_blocks", "allowed_metadata", "status"],
+  "properties": {
+    "job_id": {"type": "string"},
+    "original_hash": {"type": ["string", "null"]},
+    "actions": {"type": "array"},
+    "protected_blocks": {"type": "array", "items": {"type": "string"}},
+    "allowed_metadata": {"type": "array", "items": {"type": "string"}},
+    "status": {"type": "string"}
+  },
+  "additionalProperties": true
+}
+

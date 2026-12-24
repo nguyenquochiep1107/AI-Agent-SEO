@@ -1,0 +1,8 @@
+{
+  "platform": "pinterest",
+  "skill_id": "S06",
+  "fields": ["title", "description", "alt_text", "optional_link", "media"],
+  "requires_media": true,
+  "link_mode": ["NO_LINK", "OPTIONAL"],
+  "notes": "Utility checklist/infographic; asset license and alt text required."
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "seo-agent/research-report/v1",
+  "type": "object",
+  "required": ["job_id", "generated_at", "mode", "provenance", "input", "original", "serp", "ai_overview", "competitors", "evidence", "intent", "gap_cells", "gaps", "limitations", "budget", "status"],
+  "properties": {
+    "job_id": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "mode": {"type": "string"},
+    "provenance": {"enum": ["FIXTURE", "LIVE", "MANUAL"]},
+    "serp": {"type": "array"},
+    "ai_overview": {"type": "array"},
+    "competitors": {"type": "array"},
+    "evidence": {"type": "array"},
+    "intent": {"type": "array"},
+    "gap_cells": {"type": "array"},
+    "gaps": {"type": "array"},
+    "limitations": {"type": "array", "items": {"type": "string"}},
+    "budget": {"type": "object"},
+    "status": {"type": "string"}
+  },
+  "additionalProperties": true
+}
+

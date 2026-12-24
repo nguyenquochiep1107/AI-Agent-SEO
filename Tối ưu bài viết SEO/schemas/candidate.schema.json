@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "seo-agent/candidate/v1",
+  "type": "object",
+  "required": ["job_id", "original_hash", "candidate_hash", "provenance", "changes", "claims_evidence_map", "publishable", "status"],
+  "properties": {
+    "job_id": {"type": "string"},
+    "original_hash": {"type": ["string", "null"]},
+    "candidate_hash": {"type": "string"},
+    "provenance": {"enum": ["FIXTURE", "LIVE", "MANUAL"]},
+    "changes": {"type": "array"},
+    "claims_evidence_map": {"type": "object"},
+    "allowed_metadata_patch": {"type": "object"},
+    "publishable": {"type": "boolean"},
+    "status": {"type": "string"}
+  },
+  "additionalProperties": true
+}
+

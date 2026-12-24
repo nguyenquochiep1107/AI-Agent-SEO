@@ -1,0 +1,10 @@
+{
+  "accounts": [
+    {"account_id": "acct_pinterest_fuwa3e", "platform": "pinterest", "account_ref": "fuwa3e_ecoenzyme", "owner": "Fuwa3e", "owner_supplied_url": "https://www.pinterest.com/fuwa3e_ecoenzyme/", "auth_ref": null, "enabled": false, "permission_status": "NEEDS_REVIEW", "policy_status": "NEEDS_REVIEW"},
+    {"account_id": "acct_linkedin_fuwa3e", "platform": "linkedin", "account_ref": "fuwa-biotech-4ba533402", "owner": "Fuwa3e", "owner_supplied_url": "https://www.linkedin.com/in/fuwa-biotech-4ba533402/", "auth_ref": null, "enabled": false, "permission_status": "NEEDS_REVIEW", "policy_status": "NEEDS_REVIEW"},
+    {"account_id": "acct_threads_fuwa3e", "platform": "threads", "account_ref": "fuwa3e_ecoenzyme", "owner": "Fuwa3e", "owner_supplied_url": "https://www.threads.com/@fuwa3e_ecoenzyme", "auth_ref": null, "enabled": false, "permission_status": "NEEDS_REVIEW", "policy_status": "NEEDS_REVIEW"},
+    {"account_id": "acct_x_fuwa3e", "platform": "x", "account_ref": "fuwa3e_enzyme", "owner": "Fuwa3e", "owner_supplied_url": "https://x.com/fuwa3e_enzyme", "auth_ref": null, "enabled": false, "permission_status": "NEEDS_REVIEW", "policy_status": "NEEDS_REVIEW"},
+    {"account_id": "acct_tumblr_fuwa3e", "platform": "tumblr", "account_ref": "fuwa3e-ecoenzyme", "owner": "Fuwa3e", "owner_supplied_url": "https://www.tumblr.com/fuwa3e-ecoenzyme", "auth_ref": null, "enabled": false, "permission_status": "NEEDS_REVIEW", "policy_status": "NEEDS_REVIEW"},
+    {"account_id": "acct_band_fuwa3e", "platform": "band", "account_ref": "band_102233463", "owner": "Fuwa3e", "owner_supplied_url": "https://www.band.us/band/102233463/post", "auth_ref": null, "enabled": false, "permission_status": "NEEDS_REVIEW", "policy_status": "NEEDS_REVIEW"}
+  ]
+}

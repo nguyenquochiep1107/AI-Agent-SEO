@@ -1,0 +1,47 @@
+schema_version: "1.0"
+status: APPROVED
+approved_by: project_owner
+approved_at: 2026-12-07
+approval_scope: "Agent 2 tối ưu bài viết đã tồn tại trên toàn bộ https://fuwa.com.vn/"
+policy_id: fuwa3e-agent2-inherited-agent1-v1
+locale: vi-VN
+site_scope: "https://fuwa.com.vn"
+url_scope: "https://fuwa.com.vn/"
+url_scope_rule: "Chỉ xử lý URL thuộc domain này và có trong Sheet1; không giới hạn theo category."
+agent_role: OPTIMIZE_EXISTING_ARTICLES
+input_contract: "User-supplied keyword workbook + existing article URLs"
+new_post_allowed: false
+source_agent: "Agent 1 — Viết bài SEO — FUWA3E Home Care"
+primary_keyword_required: true
+allowed_actions: [KEEP, UPDATE, ADD, MERGE, REMOVE]
+protected_fields: [url, slug, canonical, indexability, identity, author, publish_date, taxonomy, media, featured_image, cta, tracking, gutenberg, shortcode, custom_builder, rank_math]
+allowed_metadata_fields: [seo_title, meta_description]
+metadata_review_required: true
+metadata_update_rule: "Mỗi run phải đọc và đánh giá SEO Title/Meta Description; UPDATE khi bản hiện tại không phục vụ đúng query hoặc intent. Nếu giữ nguyên phải ghi lý do. Ghi metadata là transaction riêng, không gộp vào content-only write."
+gsc_query_cluster_policy:
+  enabled: true
+  source: "GSC Search Analytics query + page"
+  same_url_required: true
+  same_intent_or_close_variant_required: true
+  require_no_cannibalization: true
+  allow_sheet1_mutation: false
+  allow_new_task_creation: false
+  record_in_tracker: true
+  blocked_status: GSC_QUERY_CLUSTER_REVIEW_REQUIRED
+metadata_review_required: true
+metadata_update_rule: "Mỗi run phải đọc và đánh giá SEO Title/Meta Description; UPDATE khi bản hiện tại không phục vụ đúng query hoặc intent. Nếu giữ nguyên phải ghi lý do. Ghi metadata là transaction riêng, không gộp vào content-only write."
+gsc_query_cluster_policy:
+  enabled: true
+  source: "GSC Search Analytics query + page"
+  same_url_required: true
+  same_intent_or_close_variant_required: true
+  require_no_cannibalization: true
+  allow_sheet1_mutation: false
+  allow_new_task_creation: false
+  record_in_tracker: true
+  blocked_status: GSC_QUERY_CLUSTER_REVIEW_REQUIRED
+require_evidence_for_new_claims: true
+min_audit_score: 90
+max_repairs: 2
+allow_fixture_candidate: false
+human_review_required_for: [brand_claim, health, safety, certification, performance, environmental_impact, price, review]

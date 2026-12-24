@@ -1,0 +1,6 @@
+.secrets/
+agent2_wordpress_oauth.json
+*.dpapi
+__pycache__/
+logs/
+.env

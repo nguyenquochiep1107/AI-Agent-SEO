@@ -1,0 +1,4 @@
+{
+  "quotas": [],
+  "defaults": {"cap": 0, "reserved": 0, "consumed": 0, "budget_minor": 0}
+}

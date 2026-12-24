@@ -1,0 +1,31 @@
+[build-system]
+requires = []
+build-backend = "_build_backend"
+backend-path = ["."]
+
+[project]
+name = "seo-content-optimization-agent"
+version = "0.1.0"
+description = "Fixture-first, evidence-preserving SEO content research agent"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "openpyxl>=3.1,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+gsc = [
+  "google-api-python-client>=2.100,<3",
+  "google-auth-oauthlib>=1.2,<2",
+]
+
+[project.scripts]
+seo-agent = "seo_agent.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

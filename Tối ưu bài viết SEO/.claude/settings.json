@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "additionalDirectories": [
+      "D:\\Codex\\Project\\AI SEO Agent\\Skills\\Viết bài SEO Agent 1",
+      "D:\\Codex\\Project\\AI SEO Agent\\Agent viết bài SEO"
+    ],
+    "allow": [
+      "Bash(.venv/Scripts/seo-agent.exe *)",
+      "Bash(./.venv/Scripts/seo-agent.exe *)",
+      "Bash(.venv/Scripts/python.exe -m unittest *)",
+      "Bash(./.venv/Scripts/python.exe -m unittest *)",
+      "Bash(.venv/Scripts/python.exe -c *)",
+      "Bash(./.venv/Scripts/python.exe -c *)",
+      "PowerShell(.\\.venv\\Scripts\\seo-agent.exe *)",
+      "PowerShell(& .\\.venv\\Scripts\\seo-agent.exe *)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe -m unittest *)",
+      "PowerShell(& .\\.venv\\Scripts\\python.exe -m unittest *)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe -c *)",
+      "PowerShell(& .\\.venv\\Scripts\\python.exe -c *)",
+      "WebSearch",
+      "WebFetch",
+      "Edit(/runtime/**)"
+    ],
+    "deny": [
+      "Read(/.env)",
+      "Read(/.env.agent2)",
+      "Read(/.env.serp)",
+      "Read(/.secrets/**)",
+      "Edit(/.env)",
+      "Edit(/.env.agent2)",
+      "Edit(/.env.serp)",
+      "Edit(/.secrets/**)",
+      "Bash(cat .env*)",
+      "Bash(cat .secrets*)",
+      "PowerShell(Get-Content .env*)",
+      "PowerShell(Get-Content .\\.env*)",
+      "PowerShell(Get-Content .secrets*)",
+      "PowerShell(Get-Content .\\.secrets*)"
+    ]
+  }
+}

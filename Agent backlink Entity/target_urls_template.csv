@@ -1,0 +1,5 @@
+target_id,target_url,article_title,topic,entity,language,campaign_month,platforms,priority,status,notes
+FUWA-2026-12-001,https://fuwa.com.vn/,Trang chủ Fuwa3e - URL kiểm thử cấu trúc,Giới thiệu thương hiệu,Fuwa3e,vi-VN,2026-12,Tumblr;Pinterest;LinkedIn;Threads;X;BAND,high,DRAFT,Thay URL trang chủ bằng URL bài viết thật trước khi chạy campaign
+TEST-BLOCK-TUMBLR,https://www.tumblr.com/fuwa3e-ecoenzyme,Không dùng profile Tumblr làm target,Placement profile,Fuwa3e,vi-VN,2026-12,Tumblr,low,DRAFT,Dòng kiểm thử phải bị chặn: Tumblr là placement/account URL không phải target backlink
+TEST-BLOCK-HTTP,http://fuwa.com.vn/bai-viet-can-thay,Không dùng HTTP,Kiểm thử HTTPS,Fuwa3e,vi-VN,2026-12,Tumblr,low,DRAFT,Dòng kiểm thử phải bị chặn vì target bắt buộc dùng HTTPS
+TEST-REPLACE-URL,REPLACE_WITH_REAL_FUWA_ARTICLE_URL,Thay bằng bài viết thực tế,Chưa xác định,Fuwa3e,vi-VN,2026-12,Tumblr,normal,DRAFT,Cần thay bằng URL HTTPS thật thuộc fuwa.com.vn trước khi xác minh

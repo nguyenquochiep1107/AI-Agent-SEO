@@ -1,0 +1,164 @@
+# Canonical site profile for the Nếp Sống Xanh SEO Writer Agent.
+# Do not store OAuth secrets or access tokens in this file.
+
+profile_version: "1.0"
+last_verified: "2026-12-02"
+verification_mode: "public_read_plus_authenticated_read"
+
+site:
+  name: "Nếp Sống Xanh"
+  url: "https://nepsongxanh.wordpress.com"
+  site_id: 259284117
+  visibility: "public"
+  launch_status: "launched"
+  tagline: "Sống lành, chọn hiểu biết."
+  description: "Nếp Sống Xanh là một không gian đọc dành cho những ai muốn sống lành mạnh hơn và lựa chọn có hiểu biết hơn mỗi ngày."
+  logo_url: "https://nepsongxanh.wordpress.com/wp-content/uploads/2026/12/nep-song-xanh-logo.png"
+
+api:
+  provider: "WordPress.com"
+  base_url: "https://public-api.wordpress.com"
+  preferred_namespace: "/rest/v1.1/sites/{site_id}"
+  site_id: 259284117
+  auth_mode: "oauth2_bearer"
+  token_file: ".wpcom_oauth_token.json"
+  allowed_scopes:
+    - sites
+    - posts
+    - taxonomy
+    - media
+  write_policy: "draft_only"
+  publish_requires_explicit_approval: true
+  direct_wp_json_status: 404
+  notes:
+    - "Use numeric site ID with WordPress.com Public API."
+    - "Do not request global scope unless a specific endpoint proves it is necessary."
+    - "Never print or commit the OAuth token."
+
+content_inventory:
+  public_posts: 0
+  public_pages: 1
+  public_tags: 0
+  categories: 6
+  about_page:
+    title: "Về Nếp Sống Xanh"
+    slug: "gioi-thieu"
+    url: "https://nepsongxanh.wordpress.com/gioi-thieu/"
+  current_content_state: "new_site_with_about_page_and_taxonomy"
+
+positioning:
+  core_promise: "Giúp người đọc sống lành mạnh hơn và lựa chọn có hiểu biết hơn trong đời sống thực tế."
+  editorial_angle: "Sống xanh là một hành trình phù hợp với cuộc sống thực tế, không phải tiêu chuẩn hoàn hảo."
+  primary_topics:
+    - "sống xanh"
+    - "sống khỏe"
+    - "nhà cửa xanh"
+    - "tiêu dùng thông minh"
+    - "ăn uống lành mạnh"
+  target_reader:
+    status: "verified_at_site_level; persona_detail_pending"
+    description: "Người muốn sống lành mạnh hơn và đưa ra lựa chọn tiêu dùng, sinh hoạt có hiểu biết hơn."
+  language: "vi-VN"
+  tone:
+    - "thân thiện"
+    - "bình tĩnh"
+    - "thực tế"
+    - "không phán xét"
+    - "minh bạch"
+  avoid:
+    - "giọng đạo đức hóa hoặc tạo cảm giác người đọc phải sống hoàn hảo"
+    - "tuyên bố tuyệt đối về an toàn, tự nhiên hoặc tác động môi trường"
+    - "quảng cáo trá hình"
+    - "khẳng định vượt quá dữ liệu nguồn"
+
+editorial_principles:
+  - "Ưu tiên nguồn đáng tin cậy."
+  - "Phân biệt dữ liệu với ý kiến."
+  - "Không đồng nhất tự nhiên với an toàn tuyệt đối."
+  - "Minh bạch về tài trợ hoặc liên kết thương mại nếu có."
+  - "Nội dung sức khỏe chỉ mang tính tham khảo, không thay thế tư vấn y tế."
+  - "Đưa khuyến nghị có điều kiện, bối cảnh và giới hạn rõ ràng."
+
+taxonomy:
+  categories:
+    - id: 793724876
+      name: "Nhà cửa xanh"
+      slug: "nha-cua-xanh"
+      description: "Không gian sống, vệ sinh nhà cửa và sử dụng tài nguyên hợp lý."
+      post_count: 0
+      enabled_for_new_posts: true
+    - id: 24128792
+      name: "Sống khỏe"
+      slug: "song-khoe"
+      description: "Thói quen sinh hoạt lành mạnh, vận động và chăm sóc bản thân."
+      post_count: 0
+      enabled_for_new_posts: true
+    - id: 52185190
+      name: "Sống xanh"
+      slug: "song-xanh"
+      description: "Thói quen bền vững, giảm lãng phí và sống hài hòa với môi trường."
+      post_count: 0
+      enabled_for_new_posts: true
+    - id: 30123717
+      name: "Tiêu dùng thông minh"
+      slug: "tieu-dung-thong-minh"
+      description: "Đọc nhãn, hiểu thành phần và cân nhắc lựa chọn sản phẩm."
+      post_count: 0
+      enabled_for_new_posts: true
+    - id: 110182550
+      name: "Ăn uống lành mạnh"
+      slug: "an-uong-lanh-manh"
+      description: "Kiến thức và thói quen ăn uống cân bằng."
+      post_count: 0
+      enabled_for_new_posts: true
+    - id: 1
+      name: "Uncategorized"
+      slug: "uncategorized"
+      description: "Category mặc định của WordPress."
+      post_count: 0
+      enabled_for_new_posts: false
+  tags:
+    status: "not_configured"
+    current_count: 0
+    rule: "Chỉ tạo tag khi có nhóm nội dung lặp lại và tag giúp điều hướng thật sự."
+
+seo_defaults:
+  primary_search_market: "Việt Nam"
+  language: "Tiếng Việt"
+  title_policy: "Nêu rõ vấn đề và lợi ích; không giật tít."
+  meta_description_policy: "Tóm tắt giá trị bài viết và đúng search intent; không hứa quá mức."
+  slug_policy: "Chữ thường, không dấu, ngắn, dùng dấu gạch ngang."
+  internal_link_policy: "Chỉ liên kết tới bài/trang liên quan thật sự; site hiện chưa có post để liên kết."
+  external_source_policy: "Ưu tiên cơ quan chuyên môn, tổ chức quốc tế, trường đại học, tài liệu chính thức và nguồn có thể truy vết."
+  schema_or_seo_plugin: "not_verified"
+
+publishing_policy:
+  default_status: "draft"
+  automatic_publish: false
+  automatic_schedule: false
+  human_approval_required: true
+  test_draft:
+    post_id: 46
+    slug: "kiem-tra-ket-noi-api-nep-song-xanh"
+    status: "draft"
+  media_upload: "allowed_in_draft_flow"   # upload Media + ALT qua scripts/wp_publish_draft.py khi tạo bản nháp
+  draft_tool: "scripts/wp_publish_draft.py --code <Mã bài>"
+  excel_update_tool: "scripts/update_content_plan.py --code <Mã bài>"
+  rules_source: "Skills/nep-song-xanh-seo-writer/SKILL.md"
+  external_links: "must_be_reviewed"
+  affiliate_or_sponsored_content: "must_be_disclosed_and_approved"
+
+open_questions:
+  - "Tên tác giả hoặc byline mặc định là gì?"
+  - "Độc giả ưu tiên: gia đình, người trẻ, người mới sống xanh hay nhóm khác?"
+  - "Website có mục tiêu thương mại, affiliate hoặc tài trợ không?"
+  - "Có quy định riêng về độ dài, lịch đăng và CTA không?"
+  - "SEO plugin hoặc custom fields nào sẽ lưu meta title/meta description?"
+  - "Nguồn ảnh nào được phép sử dụng và ai duyệt alt text?"
+  - "Có cần kết nối Google Search Console/GA4 sau khi site có dữ liệu không?"
+
+next_actions:
+  - "Tách cấu hình FUWA3E khỏi batch writer và publisher."
+  - "Tạo Content Plan riêng cho 5 nhóm category đang hoạt động."
+  - "Viết một bài SEO thử nghiệm ở local, chưa đăng."
+  - "Đẩy bài thử nghiệm thành Draft và đọc lại qua REST API v1.1."

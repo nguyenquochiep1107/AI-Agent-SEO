@@ -1,0 +1,81 @@
+{
+  "agent1_dir": "D:\\Codex\\Project\\AI SEO Agent\\Agent viết bài SEO",
+  "agent_role": "OPTIMIZE_EXISTING_ARTICLES",
+  "url_scope": "https://fuwa.com.vn/",
+  "url_scope_approval": "OWNER_APPROVED_2026-12-04; chỉ URL thuộc Sheet1; không đổi taxonomy WordPress",
+  "excluded_from_import": [
+    ".env",
+    "credentials",
+    "tokens",
+    "WordPress write state",
+    "Agent 1 Content Plan",
+    "Agent 1 keyword workbook"
+  ],
+  "generated_at": "2026-12-03T08:07:16.421503+00:00",
+  "import_type": "AGENT1_RULES_TO_AGENT2_KNOWLEDGE",
+  "input_contract": "User-supplied keyword workbook + existing article URLs",
+  "review_required": [
+    "Xác nhận mọi URL đầu vào là bài đã tồn tại trên fuwa.com.vn và có trong Sheet1.",
+    "Xác nhận quyền sửa nội dung hiện có theo từng post/section.",
+    "Xác nhận CTA được phép và các từ/claim cấm bổ sung.",
+    "Xác nhận metadata SEO nào được phép ghi lên CMS."
+  ],
+  "schema_version": "1.0",
+  "site_scope": "https://fuwa.com.vn",
+  "sources": [
+    {
+      "path": "D:\\Codex\\Project\\AI SEO Agent\\Agent viết bài SEO\\AGENT.md",
+      "role": "agent identity and hard boundaries",
+      "sha256": "9938982d6ed0e245ce1b944f98d33250ba25ed1f5282deb9f14e16aa8430fa19"
+    },
+    {
+      "path": "D:\\Codex\\Project\\AI SEO Agent\\Agent viết bài SEO\\README.md",
+      "role": "agent scope and default sources",
+      "sha256": "d147309ed71e907a3e8c698c674825e0c9565e5471ef9af48d18908335dc21be"
+    },
+    {
+      "path": "D:\\Codex\\Project\\AI SEO Agent\\Agent viết bài SEO\\QUY_TRINH_VA_QUY_TAC.md",
+      "role": "workflow and quality gates",
+      "sha256": "680fff2f81a156ff7a7134c03901e803a76f9ecc2ad2643ccdceaf603dfc9cc0"
+    },
+    {
+      "path": "D:\\Codex\\Project\\AI SEO Agent\\Agent viết bài SEO\\content_plan.py",
+      "role": "Content Plan reader contract",
+      "sha256": "d419f7ad69f72c103169930e366e8c717be51acab6b628296b988aaae136df9a"
+    },
+    {
+      "path": "D:\\Codex\\Project\\AI SEO Agent\\Agent viết bài SEO\\agent1_quality_gate.py",
+      "role": "quality gate implementation",
+      "sha256": "affeff977bb0b3cc233f45c08c92114f069d48df53db0049366b83e497cac7f1"
+    },
+    {
+      "path": "D:\\Codex\\Project\\AI SEO Agent\\Agent viết bài SEO\\internal_link_policy.py",
+      "role": "internal-link implementation",
+      "sha256": "e1141ae69312366c02a86e6d0acfcb09910cd591d6c8a49cae1b5c8bf3f90109"
+    },
+    {
+      "path": "D:\\Codex\\Project\\AI SEO Agent\\Agent viết bài SEO\\conclusion_quality.py",
+      "role": "conclusion quality implementation",
+      "sha256": "c24dbe541593d0ab3c5e402b761bf2d5c5a436b1c0774771445130839d8b45a4"
+    },
+    {
+      "path": "D:\\Codex\\Project\\AI SEO Agent\\Agent viết bài SEO\\safety.py",
+      "role": "write safety implementation",
+      "sha256": "827bceca9e638595b3930e0205dc3a7789b7c84762eb5ef0d45c54003af2b0d7"
+    },
+    {
+      "path": "D:\\Codex\\Project\\AI SEO Agent\\Skills\\Viết bài SEO Agent 1\\FUWA3E_SEO_WRITER_SKILL.md",
+      "role": "official SEO Writer Skill",
+      "sha256": "d37fa0f47aea5a0f3fd6f0120be3902b5957939e64aea38bafa705e6b72c434c"
+    },
+    {
+      "path": "D:\\Codex\\Project\\AI SEO Agent\\Skills\\Viết bài SEO Agent 1\\Quy trình viết bài\\QUY_TRINH_VIET_BAI_AGENT_1.md",
+      "role": "official SEO Writer workflow",
+      "sha256": "680fff2f81a156ff7a7134c03901e803a76f9ecc2ad2643ccdceaf603dfc9cc0"
+    }
+  ],
+  "status": "APPROVED",
+  "approved_by": "project_owner",
+  "approved_at": "2026-12-07",
+  "approval_scope": "Agent 2 tối ưu bài viết đã tồn tại trên toàn bộ https://fuwa.com.vn/"
+}

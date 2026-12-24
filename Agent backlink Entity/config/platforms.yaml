@@ -1,0 +1,18 @@
+{
+  "allowlist": ["pinterest", "linkedin", "threads", "x", "tumblr", "band"],
+  "defaults": {
+    "platform_enabled": false,
+    "publish_enabled": false,
+    "quota": 0,
+    "emergency_stop": true,
+    "execution_mode": "API_CANDIDATE"
+  },
+  "platforms": {
+    "pinterest": {"object_model": "board_pin", "status": "NEEDS_REVIEW"},
+    "linkedin": {"object_model": "member_or_organization_post", "status": "NEEDS_REVIEW"},
+    "threads": {"object_model": "container_published_thread", "status": "NEEDS_REVIEW"},
+    "x": {"object_model": "post", "status": "NEEDS_REVIEW"},
+    "tumblr": {"object_model": "blog_npf_post", "status": "NEEDS_REVIEW"},
+    "band": {"object_model": "band_post", "status": "NEEDS_REVIEW"}
+  }
+}

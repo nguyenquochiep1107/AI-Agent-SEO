@@ -1,0 +1,89 @@
+{
+  "schema_version": "monitoring-snapshot-v1",
+  "provenance": "FIXTURE",
+  "site_id": "fuwa-fixture",
+  "site_url": "https://fuwa.com.vn/",
+  "optimized_at": "2026-10-01",
+  "snapshots": [
+    {
+      "target_url": "https://fuwa.com.vn/lam-nuoc-rua-chen-tu-thien-nhien-tu-nhien-va-cac-loai/",
+      "query": "nước tẩy chén bát",
+      "topic_categories": [],
+      "device": "mobile",
+      "country": "VN",
+      "search_type": "web",
+      "window_days": 7,
+      "baseline": {
+        "start": "2026-09-25",
+        "end": "2026-10-01",
+        "metrics": {"status": "AVAILABLE", "clicks": 10, "impressions": 100, "ctr": 0.1, "position": 8}
+      },
+      "current": {
+        "start": "2026-11-30",
+        "end": "2026-12-06",
+        "metrics": {"status": "AVAILABLE", "clicks": 8, "impressions": 70, "ctr": 0.1142857, "position": 12}
+      },
+      "confounders": ["FIXTURE: cần kiểm tra seasonality, Google updates và query changes"]
+    },
+    {
+      "target_url": "https://fuwa.com.vn/lam-nuoc-rua-chen-tu-thien-nhien-tu-nhien-va-cac-loai/",
+      "query": "nước tẩy chén bát",
+      "topic_categories": [],
+      "device": "mobile",
+      "country": "VN",
+      "search_type": "web",
+      "window_days": 14,
+      "baseline": {
+        "start": "2026-09-18",
+        "end": "2026-10-01",
+        "metrics": {"status": "AVAILABLE", "clicks": 20, "impressions": 220, "ctr": 0.090909, "position": 8.5}
+      },
+      "current": {
+        "start": "2026-11-23",
+        "end": "2026-12-06",
+        "metrics": {"status": "AVAILABLE", "clicks": 18, "impressions": 180, "ctr": 0.1, "position": 9}
+      },
+      "confounders": ["FIXTURE: so sánh cửa sổ tương đương"]
+    },
+    {
+      "target_url": "https://fuwa.com.vn/lam-nuoc-rua-chen-tu-thien-nhien-tu-nhien-va-cac-loai/",
+      "query": "nước tẩy chén bát",
+      "topic_categories": [],
+      "device": "mobile",
+      "country": "VN",
+      "search_type": "web",
+      "window_days": 28,
+      "baseline": {
+        "start": "2026-09-04",
+        "end": "2026-10-01",
+        "metrics": {"status": "AVAILABLE", "clicks": 40, "impressions": 500, "ctr": 0.08, "position": 8.2}
+      },
+      "current": {
+        "start": "2026-11-09",
+        "end": "2026-12-06",
+        "metrics": {"status": "AVAILABLE", "clicks": 36, "impressions": 430, "ctr": 0.083721, "position": 9}
+      },
+      "confounders": ["FIXTURE: không quy kết uplift/decline cho một thay đổi duy nhất"]
+    },
+    {
+      "target_url": "https://fuwa.com.vn/lam-nuoc-rua-chen-tu-thien-nhien-tu-nhien-va-cac-loai/",
+      "query": "nước tẩy chén bát",
+      "topic_categories": [],
+      "device": "mobile",
+      "country": "VN",
+      "search_type": "web",
+      "window_days": 56,
+      "baseline": {
+        "start": "2026-08-07",
+        "end": "2026-10-01",
+        "metrics": {"status": "AVAILABLE", "clicks": 85, "impressions": 1000, "ctr": 0.085, "position": 7.9}
+      },
+      "current": {
+        "start": "2026-10-12",
+        "end": "2026-12-06",
+        "metrics": {"status": "AVAILABLE", "clicks": 80, "impressions": 940, "ctr": 0.085106, "position": 8.1}
+      },
+      "confounders": ["FIXTURE: dữ liệu minh họa, không phải GSC thật"]
+    }
+  ]
+}

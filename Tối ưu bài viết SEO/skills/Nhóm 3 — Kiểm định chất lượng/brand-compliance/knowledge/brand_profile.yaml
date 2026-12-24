@@ -1,0 +1,16 @@
+schema_version: "1.0"
+status: APPROVED
+approved_by: project_owner
+approved_at: 2026-12-07
+approval_scope: "Agent 2 tối ưu bài viết đã tồn tại trên toàn bộ https://fuwa.com.vn/"
+brand_id: fuwa3e-sitewide
+brand_name: FUWA3E
+brand_scope: "Toàn bộ website https://fuwa.com.vn/; không giới hạn ở danh mục Home Care."
+audience: "Người dùng Việt Nam truy cập toàn bộ fuwa.com.vn và cần thông tin rõ ràng, có căn cứ để tìm hiểu, lựa chọn hoặc sử dụng sản phẩm/nội dung FUWA phù hợp."
+voice: "Tiếng Việt có dấu 100%; chuyên nghiệp nhưng gần gũi, rõ ràng, hữu ích, trung thực; áp dụng 5C: Concise, Coherent, Confident có căn cứ, Contextual và Clear."
+tone: [clear, helpful, honest, professional, friendly]
+allowed_terms: [FUWA3E, Home Care, Eco-Enzyme, "enzyme vỏ dứa"]
+forbidden_terms: ["cam kết lên Top", "bảo đảm lên Top", "bảo đảm xuất hiện trong Google AI Overview"]
+cta_policy: preserve_existing
+sensitive_topics: [health, children, certification, product_claims, safety, performance, environmental_impact]
+visible_brand_casing: FUWA3E

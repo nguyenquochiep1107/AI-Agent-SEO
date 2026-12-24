@@ -1,0 +1,32 @@
+# Bí mật và token — KHÔNG BAO GIỜ đưa lên GitHub
+.env
+.env.*
+!.env.example
+!.env.*.example
+.secrets/
+*.dpapi
+*token*.json
+!*token*.example.json
+agent2_wordpress_oauth.json
+.wpcom_oauth_token.json
+
+# Môi trường Python và file tạm
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+*.egg-info/
+dist/
+build/
+
+# Kết quả chạy hằng ngày (mỗi máy tự sinh ra)
+outputs/
+runtime/
+tmp_previews/
+data/*.sqlite3
+*.log
+*.bak
+*.bak-*
+*.inspect.ndjson

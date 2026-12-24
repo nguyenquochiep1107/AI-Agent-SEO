@@ -1,0 +1,8 @@
+{
+  "platform": "threads",
+  "skill_id": "S08",
+  "fields": ["text", "optional_link", "media"],
+  "requires_media": false,
+  "link_mode": ["NO_LINK", "OPTIONAL"],
+  "notes": "Independent conversational post; no automated replies or thread farming."
+}

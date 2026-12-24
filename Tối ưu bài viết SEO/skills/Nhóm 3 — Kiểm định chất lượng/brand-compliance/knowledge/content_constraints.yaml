@@ -1,0 +1,40 @@
+schema_version: "1.0"
+status: APPROVED
+approved_by: project_owner
+approved_at: 2026-12-07
+approval_scope: "Agent 2 tối ưu bài viết đã tồn tại trên toàn bộ https://fuwa.com.vn/"
+preserve_blocks: [cta, media, featured_image, shortcode, tracking, gutenberg, custom_builder, toc, existing_internal_links, rank_math, schema]
+allow_full_rewrite: true
+edit_mode: MINIMAL_DIFF
+full_rewrite_requires: [intent_failure, high_priority_gap_count, evidence_plan, owner_approval]
+full_rewrite_high_priority_gap_threshold: 3
+max_content_shrink_ratio_before_review: 0.25
+require_section_decision_table: true
+require_two_verified_numeric_evidence: true
+minimum_verified_numeric_evidence: 2
+minimum_distinct_external_numeric_sources: 2
+numeric_evidence_external_only: true
+numeric_evidence_fields: [claim, value, unit, source_url, source_scope, captured_at]
+numeric_evidence_failure_status: NEEDS_EVIDENCE
+numeric_evidence_source_rule: "Ít nhất 2 URL độc lập bên ngoài website FUWA; chấp nhận báo cáo/khảo sát Statista, Nielsen/NielsenIQ, PwC, cơ quan nhà nước, tổ chức quốc tế hoặc nghiên cứu chuyên môn khi có URL/report, thời điểm và phạm vi xác minh được."
+first_party_numeric_data_rule: "Dữ liệu từ trang FUWA/SKU chỉ dùng mô tả đúng sản phẩm và không được tính vào quota external numeric evidence."
+allow_url_change: false
+allow_canonical_change: false
+allow_indexability_change: false
+allow_new_internal_links_without_verified_destination: false
+preserve_existing_cta: true
+preserve_existing_media: true
+preserve_existing_identity: true
+preserve_existing_metadata_unless_allowlisted: true
+metadata_review_required: true
+metadata_transaction_rule: "SEO Title và Meta Description phải được đọc, đánh giá và đưa vào candidate nếu cần cải thiện; chỉ ghi qua approval/audit riêng có backup và GET readback. Rank Math Focus Keyword vẫn được bảo vệ."
+gsc_query_cluster_rule: "Được dùng query/page cùng URL từ GSC để mở rộng nội dung và metadata sau khi kiểm tra intent, cannibalization, dữ liệu và claim; không sửa Sheet1, không chuyển URL, không tự tạo task mới."
+metadata_review_required: true
+metadata_transaction_rule: "SEO Title và Meta Description phải được đọc, đánh giá và đưa vào candidate nếu cần cải thiện; chỉ ghi qua approval/audit riêng có backup và GET readback. Rank Math Focus Keyword vẫn được bảo vệ."
+gsc_query_cluster_rule: "Được dùng query/page cùng URL từ GSC để mở rộng nội dung và metadata sau khi kiểm tra intent, cannibalization, dữ liệu và claim; không sửa Sheet1, không chuyển URL, không tự tạo task mới."
+edit_scope: "Được phép rewrite toàn bộ nội dung biên tập khi có GAP/evidence; vẫn bảo vệ trường kỹ thuật, media, CTA và nội dung protected."
+preservation_rule: "Giữ lại phần nội dung đang hữu ích; mặc định patch theo section và không cắt quá 25% nếu chưa có review."
+section_decision_rule: "Mỗi section phải được đánh dấu KEEP/UPDATE/ADD/MERGE/REMOVE kèm lý do và evidence."
+conclusion_rule: "Kết luận là section cuối, một đoạn 70–110 từ, không CTA và không thêm claim mới."
+paragraph_rule: "Đoạn văn nội dung thường 2–3 câu; xem xét tách nếu vượt 3 câu hoặc khoảng 100 từ."
+internal_link_rule: "Chỉ link tới Post thật, cùng danh mục, liên quan, đã xác minh; mỗi URL tối đa một lần; không bịa URL."
